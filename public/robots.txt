@@ -1,0 +1,29 @@
+# robots.txt — The Men's Revival Chamber
+# TODO: Update the Sitemap URL below if you connect a custom domain.
+
+User-agent: *
+Allow: /
+
+# Explicitly allow major AI / Answer Engine crawlers for GEO & AEO visibility
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://the-mens-revival-chamber.github.io/sitemap.xml

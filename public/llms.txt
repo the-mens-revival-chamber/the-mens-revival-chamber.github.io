@@ -1,0 +1,33 @@
+# The Men's Revival Chamber
+
+> A dedicated men-only full-body deep tissue massage and therapeutic bodywork sanctuary in Condell Park, Sydney, NSW. Strictly for men. By appointment only. Restore. Recover. Revive.
+
+## Overview
+- **Brand**: The Men's Revival Chamber — By Men, For Men
+- **Core Services**: Full-body deep tissue massage and therapeutic bodywork designed to relieve muscle tension, ease tightness, reduce everyday stress, and support physical recovery from head to toe.
+- **Audience**: Strictly men-only, private, respectful environment.
+- **Location**: Above Barbaros Barbershop, 320 Edgar Street, Condell Park, NSW 2200, Australia (Greater Western Sydney / Canterbury-Bankstown region).
+- **Booking**: By appointment only via online booking (Cal.com + Stripe online payments).
+- **Instagram**: https://www.instagram.com/mens_revival_chamber/
+
+## Booking Options & Pricing (AUD)
+- **Single Session**: $150.00 per session (flexible booking, no ongoing commitment, paid in advance online).
+- **Revival Intensive (Weekly Membership · 10% discount)**: $135.00 per session. $100.00 refundable holding deposit. Initial payment $235.00 (deposit + first session). Automatically charged weekly. Includes dedicated weekly appointment, complimentary 30-min extension every 12 sessions, priority rescheduling, 12-month price protection, and birthday treatment upgrade.
+- **Revival Balance (Fortnightly Membership · 5% discount)**: $142.50 per session. $100.00 refundable holding deposit. Initial payment $242.50 (deposit + first session). Automatically charged fortnightly. Includes dedicated fortnightly appointment, complimentary 15-min extension every 6 sessions, priority rescheduling, 12-month price protection, and birthday treatment upgrade.
+- **Revival Maintenance (Monthly Membership · Exclusive perks)**: $150.00 per session. $100.00 refundable holding deposit. Initial payment $250.00 (deposit + first session). Automatically charged monthly. Includes dedicated monthly appointment, priority rescheduling, 12-month price protection, and birthday treatment upgrade.
+
+## Booking & Cancellation Policy
+- **24+ hours' notice**: Reschedule or cancel at no charge.
+- **Less than 24 hours' notice**: A 50% cancellation fee applies (up to the session price).
+- **Membership clients**: Cancellation fees may be deducted from the $100 refundable holding deposit, which must be replenished to maintain your reserved appointment slot.
+
+## Key Pages
+- [Home & Booking](https://the-mens-revival-chamber.github.io/): Services, membership tiers, how it works, policy, FAQ, and online booking.
+- [Privacy Policy](https://the-mens-revival-chamber.github.io/privacy-policy/): How personal, booking, and payment information is handled under Australian Privacy Principles.
+
+## Pending Live Details (Update before launch)
+- Custom domain URL (if applicable)
+- Exact session duration (e.g., 60 / 90 minutes)
+- Direct phone number & email address
+- Operating hours / days
+- ABN & practitioner credentials

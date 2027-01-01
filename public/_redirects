@@ -1,0 +1,11 @@
+# Cloudflare Pages redirect rules
+# TODO: Replace with your custom domain canonical redirect once DNS is live, e.g.:
+# https://www.themensrevivalchamber.com.au/* https://themensrevivalchamber.com.au/:splat 301
+
+/privacy /privacy-policy/ 301
+/privacy/ /privacy-policy/ 301
+/terms /#policy 302
+/book /#booking 302
+/booking /#booking 302
+/memberships /#memberships 302
+/membership /#memberships 302

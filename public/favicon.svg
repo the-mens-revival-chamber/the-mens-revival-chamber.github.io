@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Men's Revival Chamber monogram">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0d3a1"/>
+      <stop offset="50%" stop-color="#c98d4b"/>
+      <stop offset="100%" stop-color="#8b5523"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0d0907"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="11.5" fill="none" stroke="url(#gold)" stroke-width="1.8" stroke-opacity="0.7"/>
+  <!-- Minimalist geometric wolf crown emblem -->
+  <path d="M32 10l5 8 8-5-3 11 4 10-14 19-14-19 4-10-3-11 8 5 5-8z" fill="none" stroke="url(#gold)" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M32 23v18M25 32l4 2M39 32l-4 2" stroke="url(#gold)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
